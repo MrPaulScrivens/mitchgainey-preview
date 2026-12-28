@@ -43,5 +43,7 @@ The production build has no `noindex`, ships a real `robots.txt` and `sitemap.xm
 - **EBEFT for Trauma.** No registration link or fee on the old site, so the button opens an email enquiry.
 - **Focusing "Register".** The old button linked to an unrelated store page, so it now opens an email. Use a booking link if he has one.
 - **Focusing times.** Shown as 8–10:30am UK / 7–9:30pm Sydney. These hold until late March, when the clocks change in both countries.
-- **EBEFT article date.** Shows 28 May 2019, which looks like a Squarespace placeholder. The article also credits the Clinical EFT model to Dawson Church, while the training page credits Dr Peta Stapleton.
+- **EBEFT article date.** Shows 28 May 2019, which looks like a Squarespace placeholder. (Church vs Stapleton is fine: Mitch's tapping guide says Church standardized Clinical EFT and Evidence-Based EFT grew from Stapleton's research.)
 - **Images.** Several photos are AI-generated and some show the Gemini sparkle watermark in a corner. `services-stock.jpg` is a Stocksy photo loaded from a different Squarespace account, so check the licence covers this site.
+- **Guides (`/guides/`).** Built from Mitch's Word documents of 18–19 Dec 2026, text unchanged. The History guide asked for an email sign-up offering a guided practice and reading list; it links to Pneumasoma on Substack until that exists. His titles differ between documents ("accredited teacher of Inner Relationship Focusing", "Certified Focusing Teacher", "Clinical EFT trainer", "Evidence-Based EFT trainer").
+- **The Grounded Oracle.** *The Art of Receiving* and *The Intuition Journal* are a separate brand (thegroundedoracle.netlify.app) and are not on this site.
