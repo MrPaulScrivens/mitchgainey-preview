@@ -6,3 +6,19 @@
 /resources/Blog%20Post%20Title%20One-3zaa9-zlxng-w23kj  /resources/what-is-somatic-therapy/  301
 /resources/Blog\ Post\ Title\ One-3zaa9-zlxng-w23kj     /resources/what-is-somatic-therapy/  301
 /strade-store/*            /focusing/                                   301
+
+# Short links for sharing the guides
+/become                      /guides/become/                              301
+/become/                     /guides/become/                              301
+/become-intro                /guides/become-introduction/                 301
+/become-intro/               /guides/become-introduction/                 301
+/become-science              /guides/become-science/                      301
+/become-science/             /guides/become-science/                      301
+/trauma                      /guides/how-i-work-with-trauma/              301
+/trauma/                     /guides/how-i-work-with-trauma/              301
+/tapping                     /guides/tapping/                             301
+/tapping/                    /guides/tapping/                             301
+/history                     /guides/history-of-focusing/                 301
+/history/                    /guides/history-of-focusing/                 301
+/little-door                 /guides/focusing-and-god/                    301
+/little-door/                /guides/focusing-and-god/                    301

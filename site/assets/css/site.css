@@ -43,6 +43,9 @@ h1 em,h2 em,h3 em{font-style:normal;color:var(--sage-d)}
 .dd-menu a{display:block;text-decoration:none;padding:12px 16px;border-radius:14px}
 .dd-menu a:hover,.dd-menu a[aria-current=page]{background:var(--linen)}
 .dd-menu small{display:block;color:var(--muted);font-size:13px}
+.dd-menu.dd-wide{min-width:300px}
+.dd-menu .dd-foot{margin-top:6px;padding-top:14px;border-top:1px solid var(--line);border-radius:0 0 14px 14px;font-size:15px;color:var(--muted)}
+.dd-menu .dd-foot:hover{border-radius:14px}
 .pill,.nav > a.pill{background:var(--forest);color:var(--linen)!important;padding:11px 22px!important;border-radius:999px;opacity:1!important;margin-left:8px;text-decoration:none;transition:background .3s}
 .pill:hover,.nav > a.pill:hover{background:var(--sage-d)!important}
 .burger{display:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--forest);color:var(--linen);cursor:pointer;place-items:center}
@@ -241,7 +244,7 @@ a.card:hover{transform:translateY(-6px);background:var(--blush)}
 /* footer */
 .site-footer{background:var(--forest);color:var(--on-dark);margin:16px;border-radius:var(--r-xl);padding:80px 0 34px;font-size:15px}
 .site-footer.joined{margin-top:0;border-radius:0 0 var(--r-xl) var(--r-xl);padding-top:30px}
-.site-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.site-footer .cols{display:grid;grid-template-columns:1.5fr 1.15fr 1fr 1fr 1fr;gap:36px}
 .site-footer .logo{color:var(--linen);font-size:34px;display:inline-block;margin-bottom:14px}
 .site-footer h3{font:500 13px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--sage);margin-bottom:16px;font-size-adjust:none}
 .site-footer ul{list-style:none;display:grid;gap:8px}
@@ -299,6 +302,8 @@ a.card:hover{transform:translateY(-6px);background:var(--blush)}
 .book h2{font-size:clamp(46px,6vw,92px)}
 
 /* ---------- guides ---------- */
+.copy-link{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.copy-link:hover{color:var(--sage-d)}
 .article .post-nav{margin-top:90px}
 .guide-card p,.article .prose p,.article .prose li,.standfirst{text-wrap:pretty}
 .guide-card h3,.article-hero h1{text-wrap:balance}
@@ -365,7 +370,7 @@ a.card:hover{transform:translateY(-6px);background:var(--blush)}
   .tag{left:0}
   .panel,.book{border-radius:28px;margin:0 8px}
   .site-footer{margin:8px;border-radius:28px}.site-footer.joined{border-radius:0 0 28px 28px;margin-top:0}
-  .site-footer .cols{grid-template-columns:1fr 1fr}
+  .site-footer .cols{grid-template-columns:1fr 1fr}.site-footer .cols > div:first-child{grid-column:1/-1}
   .person{grid-template-columns:1fr}.person img{aspect-ratio:1;min-height:0}
   .form .row{grid-template-columns:1fr}
   .section{padding:80px 0}.panel{padding:80px 0}

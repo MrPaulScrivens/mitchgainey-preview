@@ -91,3 +91,14 @@
     });
   }
 })();
+
+// Copy a guide's short link (mitchgainey.com/become etc.)
+document.querySelectorAll('.copy-link').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const onPages = /github\.io$/.test(location.hostname);
+    const url = onPages ? location.href.split('#')[0] : location.origin + btn.dataset.short;
+    try { await navigator.clipboard.writeText(url); btn.textContent = 'Link copied'; }
+    catch { btn.textContent = url.replace(/^https?:\/\//, ''); }
+    setTimeout(() => { btn.textContent = 'Copy link'; }, 2400);
+  });
+});
